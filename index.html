@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Movie Muzz</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#0b0b0b;
+color:White;
+}
+
+header{
+background:black;
+padding:15px 50px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-size:40px;
+font-weight:bold;
+color:#ffd700;
+}
+
+.search{
+padding:12px;
+width:280px;
+border:none;
+border-radius:30px;
+outline:none;
+}
+
+.hero{
+height:90vh;
+background:
+linear-gradient(to right, rgba(0,0,0,0.95), rgba(0,0,0,0.4)),
+url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=1600');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+padding:80px;
+}
+
+.hero-content{
+max-width:650px;
+}
+
+.hero-content h1{
+font-size:90px;
+color:#ffd700;
+margin-bottom:20px;
+}
+
+.hero-content p{
+font-size:24px;
+line-height:1.6;
+margin-bottom:25px;
+}
+
+.btn{
+background:#ffd700;
+border:none;
+padding:20px 40px;
+color:white;
+font-size:20px;
+border-radius:5px;
+cursor:pointer;
+}
+
+.section{
+padding:40px 50px;
+}
+
+.section h2{
+margin-bottom:20px;
+font-size:32px;
+}
+
+.movies{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.card{
+width:220px;
+background:#1a1a1a;
+border-radius:12px;
+overflow:hidden;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.card img{
+width:100%;
+height:320px;
+object-fit:cover;
+}
+
+.card-content{
+padding:12px;
+}
+
+.card-content h3{
+margin-bottom:8px;
+}
+
+.rating{
+color:gold;
+font-weight:bold;
+}
+
+footer{
+background:black;
+text-align:center;
+padding:25px;
+margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">MOVIE MUZZ</div>
+<input class="search" type="text" placeholder="Search Movies...">
+</header>
+
+<section class="hero">
+<div class="hero-content">
+<h1>MOVIE MUZZ</h1>
+
+<p>
+Watch Trending Movies, Movie Ratings,
+Reviews and Upcoming Blockbusters
+all in one place.
+</p>
+
+<button class="btn">Explore Movies</button>
+</div>
+</section>
+
+<section class="section">
+<h2>🔥 Trending Movies</h2>
+
+<div class="movies">
+
+<div class="card">
+<img src="images/pushpa2.jpg">
+<div class="card-content">
+<h3>Pushpa 2</h3>
+<p class="rating">⭐ 8.9/10</p>
+</div>
+</div>
+
+<div class="card">
+<img src="images/kalki.jpg">
+<div class="card-content">
+<h3>Kalki 2898 AD</h3>
+<p class="rating">⭐ 8.7/10</p>
+</div>
+</div>
+
+<div class="card">
+<img src="images/salaar.jpg">
+<div class="card-content">
+<h3>Salaar</h3>
+<p class="rating">⭐ 8.5/10</p>
+</div>
+</div>
+
+<div class="card">
+<img src="images/devara.jpg">
+<div class="card-content">
+<h3>Devara</h3>
+<p class="rating">⭐ 8.3/10</p>
+</div>
+</div>
+
+<div class="card">
+<img src="images/og.jpg">
+<div class="card-content">
+<h3>OG</h3>
+<p class="rating">⭐ 8.8/10</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<h2>⭐ Top Rated Movies</h2>
+
+<div class="movies">
+
+<div class="card">
+<img src="images/kalki.jpg">
+<div class="card-content">
+<h3>Kalki 2898 AD</h3>
+<p class="rating">⭐ 9.0/10</p>
+</div>
+</div>
+
+<div class="card">
+<img src="images/salaar.jpg">
+<div class="card-content">
+<h3>Salaar</h3>
+<p class="rating">⭐ 8.8/10</p>
+</div>
+</div>
+
+<div class="card">
+<img src="images/pushpa2.jpg">
+<div class="card-content">
+<h3>Pushpa 2</h3>
+<p class="rating">⭐ 9.2/10</p>
+</div>
+</div>
+
+<div class="card">
+<img src="images/The GirlFriend.jpg">
+<div class="card-content">
+<h3>The GirlFriend</h3>
+<p class="rating">⭐ 9.8/10</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<h2>🎬 Upcoming Movies</h2>
+
+<div class="movies">
+
+<div class="card">
+<img src="images/maa-inti-bangaram.jpg">
+<div class="card-content">
+<h3>Maa Inti Bangaram</h3>
+<p>Release: June 19</p>
+</div>
+</div>
+
+<div class="card">
+<img src="images/The Paradise.jpg">
+<div class="card-content">
+<h3>The Paradise</h3>
+<p>Release: July 8</p>
+</div>
+</div>
+
+<div class="card">
+<img src="images/deewana.jpg">
+<div class="card-content">
+<h3>deewana</h3>
+<p>Release: June 20</p>
+</div>
+</div>
+
+<div class="card">
+<img src="images/peddi.jpg">
+<div class="card-content">
+<h3>Peddi</h3>
+<p>Release: June 4</p>
+</div>
+</div>
+
+
+</div>
+</section>
+
+<footer>
+© 2026 Movie Muzz | All Rights Reserved
+</footer>
+
+</body>
+</html>
